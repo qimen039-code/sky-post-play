@@ -1,0 +1,13 @@
+{
+ "id":"./",
+ "name":"云上邮局 · 四季画境",
+ "short_name":"云上邮局",
+ "lang":"zh-CN",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "orientation":"landscape",
+ "theme_color":"#87ceee",
+ "background_color":"#fff6d6",
+ "icons":[{"src":"./island.png","sizes":"512x512","type":"image/png","purpose":"any"}]
+}
